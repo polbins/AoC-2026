@@ -1,4 +1,4 @@
-rootProject.name = "Advent of Code Kotlin Template"
+rootProject.name = "AoC-2026"
 
 dependencyResolutionManagement {
     repositories {
